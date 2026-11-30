@@ -14,6 +14,7 @@ namespace AirTransport.GUI
     public partial class FrmAirports : Form
     {
         Connect con;
+        List<Airports> lstAirports;
         public FrmAirports()
         {
             InitializeComponent();
@@ -22,7 +23,16 @@ namespace AirTransport.GUI
 
         private async void FrmAirports_Load(object sender, EventArgs e)
         {
-            dgvAllAirports.DataSource = await con.GetAllAirports();
+            lstAirports = await con.GetAllAirports();
+            dgvAllAirports.DataSource = lstAirports.Select(p => new
+            {
+                p.AirportId,
+                p.AirportName,
+                p.Country,
+                p.Region,
+                p.City,
+
+            }).ToList();
 
         }
     }
