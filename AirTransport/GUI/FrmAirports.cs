@@ -33,6 +33,12 @@ namespace AirTransport.GUI
                 p.City,
 
             }).ToList();
+            dgvAllAirports.Columns[0].HeaderText = "מספר שדה תעופה";
+            dgvAllAirports.Columns[1].HeaderText = "שם השדה";
+            dgvAllAirports.Columns[2].HeaderText = "ארץ";
+            dgvAllAirports.Columns[3].HeaderText = "אזור";
+            dgvAllAirports.Columns[4].HeaderText = "עיר";
+            dgvAllAirports.Columns[0].Width = 50;
 
         }
     }

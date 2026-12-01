@@ -32,8 +32,8 @@ namespace AirTransport.GUI
               p.Country,
               p.Status,
             }).ToList();
-            dgvAllAirlines.Columns[0].HeaderText = "מספר שדה תעופה";
-            dgvAllAirlines.Columns[1].HeaderText = "שם השדה";
+            dgvAllAirlines.Columns[0].HeaderText = "מספר חברת התעופה";
+            dgvAllAirlines.Columns[1].HeaderText = "שם החברה";
             dgvAllAirlines.Columns[2].HeaderText = "ארץ";
             dgvAllAirlines.Columns[3].HeaderText = "סטטוס";
 

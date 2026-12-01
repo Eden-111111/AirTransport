@@ -11,8 +11,8 @@ namespace AirTransport.Models
 
         public int FlightId { get; set; }
         public int AircraftId { get; set; }
-        public int DepartureAirportId { get; set; }
-        public int ArrivalAirportId { get; set; }
+        public string DepartureAirportId { get; set; }
+        public string ArrivalAirportId { get; set; }
         public string DepartureDate { get; set; }
         public string Status { get; set; }
         public string DepartureTime { get; set; }

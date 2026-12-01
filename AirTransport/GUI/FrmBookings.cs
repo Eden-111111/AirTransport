@@ -14,6 +14,7 @@ namespace AirTransport.GUI
     public partial class FrmBookings : Form
     {
         Connect con;
+        List<Bookings>lstBookings;
         public FrmBookings()
         {
             InitializeComponent();
@@ -22,7 +23,23 @@ namespace AirTransport.GUI
 
         private async void FrmBookings_Load(object sender, EventArgs e)
         {
-            dgvAllBookings.DataSource = await con.GetAllBookings();
+            lstBookings = await con.GetAllBookings();
+            dgvAllBookings.DataSource = lstBookings.Select(p => new
+            {
+                p.SeatId,
+                p.BookingDate,
+                p.BookingId,
+                p.FlightId,
+                p.PassengerCode,
+                p.TicketPrice,
+            }).ToList();
+            dgvAllBookings.Columns[0].HeaderText = "מספר מושב";
+            dgvAllBookings.Columns[1].HeaderText = "תאריך הזמנה";
+            dgvAllBookings.Columns[2].HeaderText = "מספר הזמנה";
+            dgvAllBookings.Columns[3].HeaderText = "מספר טיסה";
+            dgvAllBookings.Columns[4].HeaderText = "מספר נוסע";
+            dgvAllBookings.Columns[5].HeaderText = "מחיר הכרטיס";
+
         }
     }
 }
