@@ -36,6 +36,10 @@ namespace AirTransport.GUI
             dgvAllPassengers.Columns[1].HeaderText = "שם פרטי"; 
             dgvAllPassengers.Columns[2].HeaderText = "שם משפחה";
             dgvAllPassengers.Columns[3].HeaderText = "מספר דרכון";
+            dgvAllPassengers.Columns[0].Width = 80;
+            dgvAllPassengers.Columns[1].Width = 90;
+            dgvAllPassengers.Columns[2].Width = 90;
+            dgvAllPassengers.Columns[3].Width = 100;
         }
     }
 }
