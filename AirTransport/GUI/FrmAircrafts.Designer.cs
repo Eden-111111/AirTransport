@@ -32,12 +32,12 @@
             this.label1 = new System.Windows.Forms.Label();
             this.button1 = new System.Windows.Forms.Button();
             this.groupBox1 = new System.Windows.Forms.GroupBox();
-            this.label2 = new System.Windows.Forms.Label();
-            this.label3 = new System.Windows.Forms.Label();
-            this.label4 = new System.Windows.Forms.Label();
-            this.txtAircraft = new System.Windows.Forms.TextBox();
-            this.txtModel = new System.Windows.Forms.TextBox();
             this.txtAirport = new System.Windows.Forms.TextBox();
+            this.txtModel = new System.Windows.Forms.TextBox();
+            this.txtAircraft = new System.Windows.Forms.TextBox();
+            this.label4 = new System.Windows.Forms.Label();
+            this.label3 = new System.Windows.Forms.Label();
+            this.label2 = new System.Windows.Forms.Label();
             ((System.ComponentModel.ISupportInitialize)(this.dgvAllAircrafts)).BeginInit();
             this.groupBox1.SuspendLayout();
             this.SuspendLayout();
@@ -57,7 +57,7 @@
             this.label1.Font = new System.Drawing.Font("Microsoft Tai Le", 21.75F, System.Drawing.FontStyle.Italic, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.label1.Location = new System.Drawing.Point(188, 26);
             this.label1.Name = "label1";
-            this.label1.Size = new System.Drawing.Size(159, 37);
+            this.label1.Size = new System.Drawing.Size(169, 37);
             this.label1.TabIndex = 2;
             this.label1.Text = "סינון מטוסים";
             this.label1.Click += new System.EventHandler(this.label1_Click);
@@ -81,31 +81,32 @@
             this.groupBox1.Controls.Add(this.label2);
             this.groupBox1.Location = new System.Drawing.Point(563, 159);
             this.groupBox1.Name = "groupBox1";
-            this.groupBox1.Size = new System.Drawing.Size(257, 115);
+            this.groupBox1.Size = new System.Drawing.Size(257, 140);
             this.groupBox1.TabIndex = 4;
             this.groupBox1.TabStop = false;
             this.groupBox1.Text = "סינון";
             this.groupBox1.Visible = false;
             // 
-            // label2
+            // txtAirport
             // 
-            this.label2.AutoSize = true;
-            this.label2.Location = new System.Drawing.Point(146, 15);
-            this.label2.Name = "label2";
-            this.label2.Size = new System.Drawing.Size(105, 13);
-            this.label2.TabIndex = 0;
-            this.label2.Text = "סנן לפי מספר מטוס";
-            this.label2.Click += new System.EventHandler(this.label2_Click);
+            this.txtAirport.Location = new System.Drawing.Point(7, 41);
+            this.txtAirport.Name = "txtAirport";
+            this.txtAirport.Size = new System.Drawing.Size(100, 20);
+            this.txtAirport.TabIndex = 5;
             // 
-            // label3
+            // txtModel
             // 
-            this.label3.AutoSize = true;
-            this.label3.Location = new System.Drawing.Point(176, 68);
-            this.label3.Name = "label3";
-            this.label3.Size = new System.Drawing.Size(75, 13);
-            this.label3.TabIndex = 1;
-            this.label3.Text = "סנן לפי מודל";
-            this.label3.Click += new System.EventHandler(this.label3_Click);
+            this.txtModel.Location = new System.Drawing.Point(7, 65);
+            this.txtModel.Name = "txtModel";
+            this.txtModel.Size = new System.Drawing.Size(100, 20);
+            this.txtModel.TabIndex = 4;
+            // 
+            // txtAircraft
+            // 
+            this.txtAircraft.Location = new System.Drawing.Point(6, 15);
+            this.txtAircraft.Name = "txtAircraft";
+            this.txtAircraft.Size = new System.Drawing.Size(100, 20);
+            this.txtAircraft.TabIndex = 3;
             // 
             // label4
             // 
@@ -117,26 +118,25 @@
             this.label4.Text = "סנן לפי מספר שדה תעופה";
             this.label4.Click += new System.EventHandler(this.label4_Click);
             // 
-            // txtAircraft
+            // label3
             // 
-            this.txtAircraft.Location = new System.Drawing.Point(6, 15);
-            this.txtAircraft.Name = "txtAircraft";
-            this.txtAircraft.Size = new System.Drawing.Size(100, 20);
-            this.txtAircraft.TabIndex = 3;
+            this.label3.AutoSize = true;
+            this.label3.Location = new System.Drawing.Point(176, 68);
+            this.label3.Name = "label3";
+            this.label3.Size = new System.Drawing.Size(75, 13);
+            this.label3.TabIndex = 1;
+            this.label3.Text = "סנן לפי מודל";
+            this.label3.Click += new System.EventHandler(this.label3_Click);
             // 
-            // txtModel
+            // label2
             // 
-            this.txtModel.Location = new System.Drawing.Point(7, 65);
-            this.txtModel.Name = "txtModel";
-            this.txtModel.Size = new System.Drawing.Size(100, 20);
-            this.txtModel.TabIndex = 4;
-            // 
-            // txtAirport
-            // 
-            this.txtAirport.Location = new System.Drawing.Point(7, 41);
-            this.txtAirport.Name = "txtAirport";
-            this.txtAirport.Size = new System.Drawing.Size(100, 20);
-            this.txtAirport.TabIndex = 5;
+            this.label2.AutoSize = true;
+            this.label2.Location = new System.Drawing.Point(146, 15);
+            this.label2.Name = "label2";
+            this.label2.Size = new System.Drawing.Size(105, 13);
+            this.label2.TabIndex = 0;
+            this.label2.Text = "סנן לפי מספר מטוס";
+            this.label2.Click += new System.EventHandler(this.label2_Click);
             // 
             // FrmAircrafts
             // 
