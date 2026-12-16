@@ -4,6 +4,7 @@ using System.Linq;
 using System.Text;
 using System.Threading.Tasks;
 using System.Text.RegularExpressions;
+using System.Windows.Forms;
 
 //בדיקת תעודת זהות 
 public class validation
@@ -54,6 +55,7 @@ public class validation
         Regex reg = new Regex(pattern);
         return reg.IsMatch(tel);
     }
+
 
 
     //חישוב גיל לפי תאריך לידה
@@ -118,5 +120,21 @@ public class validation
         }
 
         return (sum % 10 == 0);
+    }
+    public static bool IsValidAircraftModel(string model)
+    {
+        if (string.IsNullOrWhiteSpace(model))
+            return false;
+
+        if (model.Length < 2 || model.Length > 50)
+            return false;
+
+        foreach (char c in model)
+        {
+            if (!char.IsLetterOrDigit(c) && c != ' ' && c != '-')
+                return false;
+        }
+
+        return true;
     }
 }

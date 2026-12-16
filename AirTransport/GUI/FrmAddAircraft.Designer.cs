@@ -28,6 +28,7 @@
         /// </summary>
         private void InitializeComponent()
         {
+            this.components = new System.ComponentModel.Container();
             this.label1 = new System.Windows.Forms.Label();
             this.label2 = new System.Windows.Forms.Label();
             this.label3 = new System.Windows.Forms.Label();
@@ -38,6 +39,8 @@
             this.txtModel = new System.Windows.Forms.TextBox();
             this.txtAirlineId = new System.Windows.Forms.TextBox();
             this.btnAddAircraft = new System.Windows.Forms.Button();
+            this.errorProvider1 = new System.Windows.Forms.ErrorProvider(this.components);
+            ((System.ComponentModel.ISupportInitialize)(this.errorProvider1)).BeginInit();
             this.SuspendLayout();
             // 
             // label1
@@ -125,6 +128,10 @@
             this.btnAddAircraft.UseVisualStyleBackColor = true;
             this.btnAddAircraft.Click += new System.EventHandler(this.btnAddAircraft_Click);
             // 
+            // errorProvider1
+            // 
+            this.errorProvider1.ContainerControl = this;
+            // 
             // FrmAddAircraft
             // 
             this.AutoScaleDimensions = new System.Drawing.SizeF(6F, 13F);
@@ -142,6 +149,8 @@
             this.Controls.Add(this.label1);
             this.Name = "FrmAddAircraft";
             this.Text = "FrmAddAircraft";
+            this.Load += new System.EventHandler(this.FrmAddAircraft_Load);
+            ((System.ComponentModel.ISupportInitialize)(this.errorProvider1)).EndInit();
             this.ResumeLayout(false);
             this.PerformLayout();
 
@@ -159,5 +168,6 @@
         private System.Windows.Forms.TextBox txtModel;
         private System.Windows.Forms.TextBox txtAirlineId;
         private System.Windows.Forms.Button btnAddAircraft;
+        private System.Windows.Forms.ErrorProvider errorProvider1;
     }
 }
