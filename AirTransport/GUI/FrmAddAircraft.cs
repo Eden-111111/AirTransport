@@ -25,6 +25,7 @@ namespace AirTransport.GUI
         {
             errorProvider1.Clear();
             bool b = true;
+            //בדיקת מספר מטוס 
             if (txtAircraftId.Text == "")
             {
                 b = false;
@@ -36,6 +37,7 @@ namespace AirTransport.GUI
                 b = false;
                 errorProvider1.SetError(txtAircraftId, "מכיל רק מספרים");
             }
+            //בדיקת מספר חברת תעופה
             if (txtAirlineId.Text == "")
             {
                 b = false;
@@ -47,13 +49,26 @@ namespace AirTransport.GUI
                 b= false;
                 errorProvider1.SetError(txtAirlineId, "מכיל רק מספרים");
             }
-         if(validation.IsValidAircraftModel(txtAirlineId.Text) == false)
+            //בדיקת מודל
+
+            if (validation.IsValidAircraftModel(txtModel.Text) == false)
             {
                 b = false;
-                errorProvider1.SetError(txtAirlineId, "מודל שגוי");
+                errorProvider1.SetError(txtModel, "מודל שגוי");
             }
 
-
+            //בדיקת מושבים
+            if (txtSeats.Text == "")
+            {
+                b= false;
+                errorProvider1.SetError(txtSeats, "לא הזנת מספר מושבים");
+            }
+         else
+                if(validation.IsNumber(txtSeats.Text) == false)
+            {
+                b = false;
+                errorProvider1.SetError(txtSeats, "שדה זה מכיל רק מספרים");
+            }
 
             return b;
         }

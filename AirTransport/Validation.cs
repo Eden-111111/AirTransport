@@ -121,20 +121,35 @@ public class validation
 
         return (sum % 10 == 0);
     }
+    // IsValidAircraftModel - בודקת אם דגם המטוס עומד בתקן
+    // מחזירה true אם תקין, false אם לא
     public static bool IsValidAircraftModel(string model)
     {
+        // קלט ריק
         if (string.IsNullOrWhiteSpace(model))
             return false;
 
-        if (model.Length < 2 || model.Length > 50)
+        model = model.Trim();
+
+        // בדיקת אורך
+        if (model.Length < 3 || model.Length > 12)
             return false;
 
-        foreach (char c in model)
+        // תבניות תקניות
+        string[] patterns =
         {
-            if (!char.IsLetterOrDigit(c) && c != ' ' && c != '-')
-                return false;
+        @"^\d{3}-\d{1,3}[A-Za-z]{0,2}$",    // 737-800, 777-300ER
+        @"^A\d{3}(-\d{3})?([A-Za-z]{3})?$", // A320, A330-300, A320neo
+        @"^E\d{3}$"                         // E175, E190
+    };
+
+        foreach (string pattern in patterns)
+        {
+            if (System.Text.RegularExpressions.Regex.IsMatch(model, pattern,
+                System.Text.RegularExpressions.RegexOptions.IgnoreCase))
+                return true;
         }
 
-        return true;
+        return false;
     }
 }

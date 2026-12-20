@@ -30,7 +30,7 @@
         {
             this.dgvAllAircrafts = new System.Windows.Forms.DataGridView();
             this.label1 = new System.Windows.Forms.Label();
-            this.button1 = new System.Windows.Forms.Button();
+            this.btnSearch = new System.Windows.Forms.Button();
             this.groupBox1 = new System.Windows.Forms.GroupBox();
             this.txtAirport = new System.Windows.Forms.TextBox();
             this.txtModel = new System.Windows.Forms.TextBox();
@@ -62,14 +62,14 @@
             this.label1.Text = "סינון מטוסים";
             this.label1.Click += new System.EventHandler(this.label1_Click);
             // 
-            // button1
+            // btnSearch
             // 
-            this.button1.Location = new System.Drawing.Point(641, 130);
-            this.button1.Name = "button1";
-            this.button1.Size = new System.Drawing.Size(75, 23);
-            this.button1.TabIndex = 3;
-            this.button1.Text = "פתח סינון";
-            this.button1.UseVisualStyleBackColor = true;
+            this.btnSearch.Location = new System.Drawing.Point(641, 130);
+            this.btnSearch.Name = "btnSearch";
+            this.btnSearch.Size = new System.Drawing.Size(75, 23);
+            this.btnSearch.TabIndex = 3;
+            this.btnSearch.Text = "פתח סינון";
+            this.btnSearch.UseVisualStyleBackColor = true;
             // 
             // groupBox1
             // 
@@ -93,6 +93,7 @@
             this.txtAirport.Name = "txtAirport";
             this.txtAirport.Size = new System.Drawing.Size(100, 20);
             this.txtAirport.TabIndex = 5;
+            this.txtAirport.TextChanged += new System.EventHandler(this.txtAirport_TextChanged);
             // 
             // txtModel
             // 
@@ -144,7 +145,7 @@
             this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
             this.ClientSize = new System.Drawing.Size(832, 469);
             this.Controls.Add(this.groupBox1);
-            this.Controls.Add(this.button1);
+            this.Controls.Add(this.btnSearch);
             this.Controls.Add(this.label1);
             this.Controls.Add(this.dgvAllAircrafts);
             this.Name = "FrmAircrafts";
@@ -162,7 +163,7 @@
 
         private System.Windows.Forms.DataGridView dgvAllAircrafts;
         private System.Windows.Forms.Label label1;
-        private System.Windows.Forms.Button button1;
+        private System.Windows.Forms.Button btnSearch;
         private System.Windows.Forms.GroupBox groupBox1;
         private System.Windows.Forms.Label label2;
         private System.Windows.Forms.Label label4;
