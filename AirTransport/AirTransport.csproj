@@ -61,6 +61,12 @@
     <Compile Include="GUI\FrmAddAircraft.Designer.cs">
       <DependentUpon>FrmAddAircraft.cs</DependentUpon>
     </Compile>
+    <Compile Include="GUI\FrmAddAirline.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="GUI\FrmAddAirline.Designer.cs">
+      <DependentUpon>FrmAddAirline.cs</DependentUpon>
+    </Compile>
     <Compile Include="GUI\FrmAircrafts.cs">
       <SubType>Form</SubType>
     </Compile>
@@ -126,6 +132,9 @@
     </EmbeddedResource>
     <EmbeddedResource Include="GUI\FrmAddAircraft.resx">
       <DependentUpon>FrmAddAircraft.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="GUI\FrmAddAirline.resx">
+      <DependentUpon>FrmAddAirline.cs</DependentUpon>
     </EmbeddedResource>
     <EmbeddedResource Include="GUI\FrmAircrafts.resx">
       <DependentUpon>FrmAircrafts.cs</DependentUpon>

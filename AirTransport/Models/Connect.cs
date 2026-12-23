@@ -58,6 +58,13 @@ namespace AirTransport.Models
             return lstAirlines;
 
         }
+        public async Task<bool> AddAirline(Airlines airline)
+        {
+            string data = JsonConvert.SerializeObject(airline);
+            StringContent content = new StringContent(data, Encoding.UTF8, "application/json");
+            response = await Client.PostAsync("https://localhost:7180/api/Airlines", content);
+            return response.IsSuccessStatusCode;
+        }
 
         public async Task<List<Airports>> GetAllAirports()
         {

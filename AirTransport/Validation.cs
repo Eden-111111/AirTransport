@@ -152,4 +152,33 @@ public class validation
 
         return false;
     }
+    // מספר חברת תעופה - ספרות בלבד, עד 9 ספרות, וגדול מאפס
+    public static bool IsValidAirlineId(string s)
+    {
+        if (string.IsNullOrWhiteSpace(s))
+            return false;
+
+        if (!Regex.IsMatch(s.Trim(), @"^[0-9]{1,9}$"))
+            return false;
+
+        return int.Parse(s.Trim()) > 0;
+    }
+
+    // שם (חברה או ארץ) - עברית או אנגלית, לפחות 2 תווים
+    public static bool IsValidName(string s)
+    {
+        if (string.IsNullOrWhiteSpace(s))
+            return false;
+
+        s = s.Trim();
+
+        if (s.Length < 2 || s.Length > 30)
+            return false;
+
+        // מתחיל באות, ואחריה אותיות, רווח, מקף, נקודה, גרש או גרשיים
+        return Regex.IsMatch(s, @"^[A-Za-zא-ת][A-Za-zא-ת \-.'""]*$");
+    }
+
+    
+   
 }

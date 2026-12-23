@@ -32,18 +32,18 @@
             this.button1 = new System.Windows.Forms.Button();
             this.label1 = new System.Windows.Forms.Label();
             this.groupBox1 = new System.Windows.Forms.GroupBox();
-            this.txtDepartureTime = new System.Windows.Forms.TextBox();
-            this.txtDepartureAirportId = new System.Windows.Forms.TextBox();
-            this.txtArrivalAirportId = new System.Windows.Forms.TextBox();
-            this.txtDepartureDate = new System.Windows.Forms.TextBox();
-            this.txtFlightId = new System.Windows.Forms.TextBox();
-            this.txtAircraftId = new System.Windows.Forms.TextBox();
-            this.label2 = new System.Windows.Forms.Label();
-            this.label3 = new System.Windows.Forms.Label();
-            this.label4 = new System.Windows.Forms.Label();
-            this.label5 = new System.Windows.Forms.Label();
-            this.label6 = new System.Windows.Forms.Label();
             this.label7 = new System.Windows.Forms.Label();
+            this.label6 = new System.Windows.Forms.Label();
+            this.label5 = new System.Windows.Forms.Label();
+            this.label4 = new System.Windows.Forms.Label();
+            this.label3 = new System.Windows.Forms.Label();
+            this.label2 = new System.Windows.Forms.Label();
+            this.txtAircraftId = new System.Windows.Forms.TextBox();
+            this.txtFlightId = new System.Windows.Forms.TextBox();
+            this.txtDepartureDate = new System.Windows.Forms.TextBox();
+            this.txtArrivalAirportId = new System.Windows.Forms.TextBox();
+            this.txtDepartureAirportId = new System.Windows.Forms.TextBox();
+            this.txtDepartureTime = new System.Windows.Forms.TextBox();
             ((System.ComponentModel.ISupportInitialize)(this.dgvAllFlights)).BeginInit();
             this.groupBox1.SuspendLayout();
             this.SuspendLayout();
@@ -96,109 +96,109 @@
             this.groupBox1.TabIndex = 6;
             this.groupBox1.TabStop = false;
             // 
-            // txtDepartureTime
+            // label7
             // 
-            this.txtDepartureTime.Location = new System.Drawing.Point(6, 19);
-            this.txtDepartureTime.Name = "txtDepartureTime";
-            this.txtDepartureTime.Size = new System.Drawing.Size(100, 20);
-            this.txtDepartureTime.TabIndex = 0;
-            // 
-            // txtDepartureAirportId
-            // 
-            this.txtDepartureAirportId.Location = new System.Drawing.Point(6, 144);
-            this.txtDepartureAirportId.Name = "txtDepartureAirportId";
-            this.txtDepartureAirportId.Size = new System.Drawing.Size(100, 20);
-            this.txtDepartureAirportId.TabIndex = 1;
-            // 
-            // txtArrivalAirportId
-            // 
-            this.txtArrivalAirportId.Location = new System.Drawing.Point(6, 107);
-            this.txtArrivalAirportId.Name = "txtArrivalAirportId";
-            this.txtArrivalAirportId.Size = new System.Drawing.Size(100, 20);
-            this.txtArrivalAirportId.TabIndex = 2;
-            // 
-            // txtDepartureDate
-            // 
-            this.txtDepartureDate.Location = new System.Drawing.Point(6, 63);
-            this.txtDepartureDate.Name = "txtDepartureDate";
-            this.txtDepartureDate.Size = new System.Drawing.Size(100, 20);
-            this.txtDepartureDate.TabIndex = 3;
-            // 
-            // txtFlightId
-            // 
-            this.txtFlightId.Location = new System.Drawing.Point(6, 221);
-            this.txtFlightId.Name = "txtFlightId";
-            this.txtFlightId.Size = new System.Drawing.Size(100, 20);
-            this.txtFlightId.TabIndex = 4;
-            // 
-            // txtAircraftId
-            // 
-            this.txtAircraftId.Location = new System.Drawing.Point(6, 183);
-            this.txtAircraftId.Name = "txtAircraftId";
-            this.txtAircraftId.Size = new System.Drawing.Size(100, 20);
-            this.txtAircraftId.TabIndex = 5;
-            // 
-            // label2
-            // 
-            this.label2.AutoSize = true;
-            this.label2.Font = new System.Drawing.Font("Microsoft Sans Serif", 11.25F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(177)));
-            this.label2.Location = new System.Drawing.Point(135, 109);
-            this.label2.Name = "label2";
-            this.label2.Size = new System.Drawing.Size(110, 18);
-            this.label2.TabIndex = 6;
-            this.label2.Text = "מספר מטוס נוחת";
-            // 
-            // label3
-            // 
-            this.label3.AutoSize = true;
-            this.label3.Font = new System.Drawing.Font("Microsoft Sans Serif", 11.25F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(177)));
-            this.label3.Location = new System.Drawing.Point(128, 144);
-            this.label3.Name = "label3";
-            this.label3.Size = new System.Drawing.Size(122, 18);
-            this.label3.TabIndex = 7;
-            this.label3.Text = "מספר מטוס ממריא";
-            // 
-            // label4
-            // 
-            this.label4.AutoSize = true;
-            this.label4.Font = new System.Drawing.Font("Microsoft Sans Serif", 11.25F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(177)));
-            this.label4.Location = new System.Drawing.Point(162, 185);
-            this.label4.Name = "label4";
-            this.label4.Size = new System.Drawing.Size(78, 18);
-            this.label4.TabIndex = 8;
-            this.label4.Text = "מספר מטוס";
-            // 
-            // label5
-            // 
-            this.label5.AutoSize = true;
-            this.label5.Font = new System.Drawing.Font("Microsoft Sans Serif", 11.25F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(177)));
-            this.label5.Location = new System.Drawing.Point(150, 62);
-            this.label5.Name = "label5";
-            this.label5.Size = new System.Drawing.Size(95, 18);
-            this.label5.TabIndex = 9;
-            this.label5.Text = "תאריך המראה";
-            this.label5.Click += new System.EventHandler(this.label5_Click);
+            this.label7.AutoSize = true;
+            this.label7.Font = new System.Drawing.Font("Microsoft Sans Serif", 9.75F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(177)));
+            this.label7.Location = new System.Drawing.Point(162, 26);
+            this.label7.Name = "label7";
+            this.label7.Size = new System.Drawing.Size(69, 16);
+            this.label7.TabIndex = 11;
+            this.label7.Text = "מספר טיסה";
             // 
             // label6
             // 
             this.label6.AutoSize = true;
             this.label6.Font = new System.Drawing.Font("Microsoft Sans Serif", 12F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(177)));
-            this.label6.Location = new System.Drawing.Point(149, 19);
+            this.label6.Location = new System.Drawing.Point(149, 231);
             this.label6.Name = "label6";
             this.label6.Size = new System.Drawing.Size(91, 20);
             this.label6.TabIndex = 10;
             this.label6.Text = "שעת המראה";
             this.label6.Click += new System.EventHandler(this.label6_Click);
             // 
-            // label7
+            // label5
             // 
-            this.label7.AutoSize = true;
-            this.label7.Font = new System.Drawing.Font("Microsoft Sans Serif", 9.75F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(177)));
-            this.label7.Location = new System.Drawing.Point(167, 225);
-            this.label7.Name = "label7";
-            this.label7.Size = new System.Drawing.Size(69, 16);
-            this.label7.TabIndex = 11;
-            this.label7.Text = "מספר טיסה";
+            this.label5.AutoSize = true;
+            this.label5.Font = new System.Drawing.Font("Microsoft Sans Serif", 11.25F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(177)));
+            this.label5.Location = new System.Drawing.Point(145, 197);
+            this.label5.Name = "label5";
+            this.label5.Size = new System.Drawing.Size(95, 18);
+            this.label5.TabIndex = 9;
+            this.label5.Text = "תאריך המראה";
+            this.label5.Click += new System.EventHandler(this.label5_Click);
+            // 
+            // label4
+            // 
+            this.label4.AutoSize = true;
+            this.label4.Font = new System.Drawing.Font("Microsoft Sans Serif", 11.25F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(177)));
+            this.label4.Location = new System.Drawing.Point(153, 65);
+            this.label4.Name = "label4";
+            this.label4.Size = new System.Drawing.Size(78, 18);
+            this.label4.TabIndex = 8;
+            this.label4.Text = "מספר מטוס";
+            // 
+            // label3
+            // 
+            this.label3.AutoSize = true;
+            this.label3.Font = new System.Drawing.Font("Microsoft Sans Serif", 11.25F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(177)));
+            this.label3.Location = new System.Drawing.Point(124, 108);
+            this.label3.Name = "label3";
+            this.label3.Size = new System.Drawing.Size(122, 18);
+            this.label3.TabIndex = 7;
+            this.label3.Text = "מספר מטוס ממריא";
+            // 
+            // label2
+            // 
+            this.label2.AutoSize = true;
+            this.label2.Font = new System.Drawing.Font("Microsoft Sans Serif", 11.25F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(177)));
+            this.label2.Location = new System.Drawing.Point(136, 156);
+            this.label2.Name = "label2";
+            this.label2.Size = new System.Drawing.Size(110, 18);
+            this.label2.TabIndex = 6;
+            this.label2.Text = "מספר מטוס נוחת";
+            // 
+            // txtAircraftId
+            // 
+            this.txtAircraftId.Location = new System.Drawing.Point(6, 66);
+            this.txtAircraftId.Name = "txtAircraftId";
+            this.txtAircraftId.Size = new System.Drawing.Size(100, 20);
+            this.txtAircraftId.TabIndex = 5;
+            // 
+            // txtFlightId
+            // 
+            this.txtFlightId.Location = new System.Drawing.Point(6, 26);
+            this.txtFlightId.Name = "txtFlightId";
+            this.txtFlightId.Size = new System.Drawing.Size(100, 20);
+            this.txtFlightId.TabIndex = 4;
+            // 
+            // txtDepartureDate
+            // 
+            this.txtDepartureDate.Location = new System.Drawing.Point(6, 197);
+            this.txtDepartureDate.Name = "txtDepartureDate";
+            this.txtDepartureDate.Size = new System.Drawing.Size(100, 20);
+            this.txtDepartureDate.TabIndex = 3;
+            // 
+            // txtArrivalAirportId
+            // 
+            this.txtArrivalAirportId.Location = new System.Drawing.Point(6, 157);
+            this.txtArrivalAirportId.Name = "txtArrivalAirportId";
+            this.txtArrivalAirportId.Size = new System.Drawing.Size(100, 20);
+            this.txtArrivalAirportId.TabIndex = 2;
+            // 
+            // txtDepartureAirportId
+            // 
+            this.txtDepartureAirportId.Location = new System.Drawing.Point(6, 108);
+            this.txtDepartureAirportId.Name = "txtDepartureAirportId";
+            this.txtDepartureAirportId.Size = new System.Drawing.Size(100, 20);
+            this.txtDepartureAirportId.TabIndex = 1;
+            // 
+            // txtDepartureTime
+            // 
+            this.txtDepartureTime.Location = new System.Drawing.Point(6, 233);
+            this.txtDepartureTime.Name = "txtDepartureTime";
+            this.txtDepartureTime.Size = new System.Drawing.Size(100, 20);
+            this.txtDepartureTime.TabIndex = 0;
             // 
             // FrmFlight
             // 
