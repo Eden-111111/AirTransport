@@ -142,6 +142,37 @@ namespace AirTransport.Models
                 MessageBox.Show("error ");//מציג הודעת שגיאה קופצת למשתמש (MessageBox) המעידה שמשהו השתבש בקריאה.
             return lstTerminals;
         }
+        // הוספת מטוס
+        public async Task AddAircraft(Aircraft a)
+        {
+            string s = JsonConvert.SerializeObject(a); // הפיכת האובייקט לטקסט בפורמט JSON
+            var content = new StringContent(s, Encoding.UTF8, "application/json"); // אריזת המידע לשליחה לשרת
+            response = await Client.PostAsync("https://localhost:7180/api/Aircrafts", content);
+
+            if (response.IsSuccessStatusCode)
+            {
+                MessageBox.Show("המטוס נוסף בהצלחה");
+            }
+            else
+            {
+                MessageBox.Show("ההוספה נכשלה");
+            }
+        }
+        //הוספת שדה תעופה
+        public async Task<bool> AddAirport(Airports a)
+        {
+            string s = JsonConvert.SerializeObject(a); //הפיכה של אוביקט לטקסט מסוג ג'יסון
+            var content = new StringContent(s, Encoding.UTF8, "application/json"); //אריזת המידע להעברה לשרת
+            response = await Client.PostAsync("https://localhost:7180/api/Airports", content);
+            if (response.IsSuccessStatusCode)
+            {
+                MessageBox.Show("שדה התעופה נוסף בהצלחה");
+            }
+            else
+                MessageBox.Show("ההוספה נכשלה");
+
+            return response.IsSuccessStatusCode; //כדי לנקות את התיבות רק אם נוסף
+        }
 
     }
 }

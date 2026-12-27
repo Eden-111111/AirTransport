@@ -11,13 +11,36 @@ using System.Windows.Forms;
 
 namespace AirTransport.GUI
 {
-    public partial class FrmAddAircraft : Form
+    public partial class AddAircraft : Form
     {
+        Connect con = new Connect();
+        List<Aircraft> lstAircrafts;
         Aircraft a;
-        public FrmAddAircraft()
+
+        public AddAircraft()
         {
             InitializeComponent();
-            a= new Aircraft();
+            a = new Aircraft();
+        }
+
+        private async void FrmAddAircraft_Load(object sender, EventArgs e)
+        {
+            btnAddAircraft.Enabled = false; // עד שהמספר נטען
+            await ShowNextId();
+        }
+
+        private async System.Threading.Tasks.Task ShowNextId()
+        {
+            lstAircrafts = await con.GetAllAircrafts();
+            if (lstAircrafts == null)
+                return;
+
+            if (lstAircrafts.Count == 0)
+                label6.Text = "1";
+            else
+                label6.Text = (lstAircrafts.Max(x => x.AircraftId) + 1).ToString();
+
+            btnAddAircraft.Enabled = true;
         }
 
         //פעולה שבודקת האם כל הנתונים תקינים
@@ -25,32 +48,20 @@ namespace AirTransport.GUI
         {
             errorProvider1.Clear();
             bool b = true;
-            //בדיקת מספר מטוס 
-            if (txtAircraftId.Text == "")
-            {
-                b = false;
-                errorProvider1.SetError(txtAircraftId, "לא הקשת מספר מטוס");
-            }
-            else
-            if (validation.IsNumber(txtAircraftId.Text) == false)
-            {
-                b = false;
-                errorProvider1.SetError(txtAircraftId, "מכיל רק מספרים");
-            }
+
             //בדיקת מספר חברת תעופה
             if (txtAirlineId.Text == "")
             {
                 b = false;
                 errorProvider1.SetError(txtAirlineId, "לא הקשת מספר חברת תעופה");
             }
-            else
-            if (validation.IsNumber(txtAirlineId.Text) == false)
+            else if (validation.IsNumber(txtAirlineId.Text) == false)
             {
-                b= false;
+                b = false;
                 errorProvider1.SetError(txtAirlineId, "מכיל רק מספרים");
             }
-            //בדיקת מודל
 
+            //בדיקת מודל
             if (validation.IsValidAircraftModel(txtModel.Text) == false)
             {
                 b = false;
@@ -60,11 +71,10 @@ namespace AirTransport.GUI
             //בדיקת מושבים
             if (txtSeats.Text == "")
             {
-                b= false;
+                b = false;
                 errorProvider1.SetError(txtSeats, "לא הזנת מספר מושבים");
             }
-         else
-                if(validation.IsNumber(txtSeats.Text) == false)
+            else if (validation.IsNumber(txtSeats.Text) == false)
             {
                 b = false;
                 errorProvider1.SetError(txtSeats, "שדה זה מכיל רק מספרים");
@@ -72,26 +82,22 @@ namespace AirTransport.GUI
 
             return b;
         }
-        private void btnAddAircraft_Click(object sender, EventArgs e)
+
+        private async void btnAddAircraft_Click(object sender, EventArgs e)
         {
             if (Check())
             {
-                a.AircraftId = int.Parse(txtAircraftId.Text);
-                a.AirlineId= int.Parse(txtAirlineId.Text);
-                a.Model=txtModel.Text;
-                a.SeatCapacity= int.Parse(txtSeats.Text);
-                MessageBox.Show("המטוס נוסף בהצלחה");
-            }
+                a.AirlineId = int.Parse(txtAirlineId.Text);
+                a.Model = txtModel.Text;
+                a.SeatCapacity = int.Parse(txtSeats.Text);
 
-           
+                btnAddAircraft.Enabled = false; // מונע לחיצה כפולה
+                await con.AddAircraft(a); // שליחה לשרת, כולל הודעת הצלחה או כישלון
+                await ShowNextId(); // עדכון המספר הבא
+            }
         }
 
         private void txtAirlineId_TextChanged(object sender, EventArgs e)
-        {
-
-        }
-
-        private void FrmAddAircraft_Load(object sender, EventArgs e)
         {
 
         }

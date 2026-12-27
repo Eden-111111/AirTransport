@@ -1,6 +1,6 @@
 ﻿namespace AirTransport.GUI
 {
-    partial class FrmAddAircraft
+    partial class AddAircraft
     {
         /// <summary>
         /// Required designer variable.
@@ -34,12 +34,12 @@
             this.label3 = new System.Windows.Forms.Label();
             this.label4 = new System.Windows.Forms.Label();
             this.label5 = new System.Windows.Forms.Label();
-            this.txtAircraftId = new System.Windows.Forms.TextBox();
             this.txtSeats = new System.Windows.Forms.TextBox();
             this.txtModel = new System.Windows.Forms.TextBox();
             this.txtAirlineId = new System.Windows.Forms.TextBox();
             this.btnAddAircraft = new System.Windows.Forms.Button();
             this.errorProvider1 = new System.Windows.Forms.ErrorProvider(this.components);
+            this.label6 = new System.Windows.Forms.Label();
             ((System.ComponentModel.ISupportInitialize)(this.errorProvider1)).BeginInit();
             this.SuspendLayout();
             // 
@@ -89,13 +89,6 @@
             this.label5.TabIndex = 4;
             this.label5.Text = "מספר מושבים";
             // 
-            // txtAircraftId
-            // 
-            this.txtAircraftId.Location = new System.Drawing.Point(74, 73);
-            this.txtAircraftId.Name = "txtAircraftId";
-            this.txtAircraftId.Size = new System.Drawing.Size(100, 20);
-            this.txtAircraftId.TabIndex = 6;
-            // 
             // txtSeats
             // 
             this.txtSeats.Location = new System.Drawing.Point(74, 180);
@@ -132,16 +125,26 @@
             // 
             this.errorProvider1.ContainerControl = this;
             // 
+            // label6
+            // 
+            this.label6.AutoSize = true;
+            this.label6.Font = new System.Drawing.Font("Microsoft Sans Serif", 12F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(177)));
+            this.label6.Location = new System.Drawing.Point(135, 73);
+            this.label6.Name = "label6";
+            this.label6.Size = new System.Drawing.Size(39, 20);
+            this.label6.TabIndex = 11;
+            this.label6.Text = "------";
+            // 
             // FrmAddAircraft
             // 
             this.AutoScaleDimensions = new System.Drawing.SizeF(6F, 13F);
             this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
             this.ClientSize = new System.Drawing.Size(304, 450);
+            this.Controls.Add(this.label6);
             this.Controls.Add(this.btnAddAircraft);
             this.Controls.Add(this.txtAirlineId);
             this.Controls.Add(this.txtModel);
             this.Controls.Add(this.txtSeats);
-            this.Controls.Add(this.txtAircraftId);
             this.Controls.Add(this.label5);
             this.Controls.Add(this.label4);
             this.Controls.Add(this.label3);
@@ -163,11 +166,11 @@
         private System.Windows.Forms.Label label3;
         private System.Windows.Forms.Label label4;
         private System.Windows.Forms.Label label5;
-        private System.Windows.Forms.TextBox txtAircraftId;
         private System.Windows.Forms.TextBox txtSeats;
         private System.Windows.Forms.TextBox txtModel;
         private System.Windows.Forms.TextBox txtAirlineId;
         private System.Windows.Forms.Button btnAddAircraft;
         private System.Windows.Forms.ErrorProvider errorProvider1;
+        private System.Windows.Forms.Label label6;
     }
 }

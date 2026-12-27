@@ -55,11 +55,17 @@
     <Compile Include="Form1.Designer.cs">
       <DependentUpon>Form1.cs</DependentUpon>
     </Compile>
-    <Compile Include="GUI\FrmAddAircraft.cs">
+    <Compile Include="GUI\AddAirport.cs">
       <SubType>Form</SubType>
     </Compile>
-    <Compile Include="GUI\FrmAddAircraft.Designer.cs">
-      <DependentUpon>FrmAddAircraft.cs</DependentUpon>
+    <Compile Include="GUI\AddAirport.Designer.cs">
+      <DependentUpon>AddAirport.cs</DependentUpon>
+    </Compile>
+    <Compile Include="GUI\AddAircraft.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="GUI\AddAircraft.Designer.cs">
+      <DependentUpon>AddAircraft.cs</DependentUpon>
     </Compile>
     <Compile Include="GUI\FrmAddAirline.cs">
       <SubType>Form</SubType>
@@ -130,8 +136,11 @@
     <EmbeddedResource Include="Form1.resx">
       <DependentUpon>Form1.cs</DependentUpon>
     </EmbeddedResource>
-    <EmbeddedResource Include="GUI\FrmAddAircraft.resx">
-      <DependentUpon>FrmAddAircraft.cs</DependentUpon>
+    <EmbeddedResource Include="GUI\AddAirport.resx">
+      <DependentUpon>AddAirport.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="GUI\AddAircraft.resx">
+      <DependentUpon>AddAircraft.cs</DependentUpon>
     </EmbeddedResource>
     <EmbeddedResource Include="GUI\FrmAddAirline.resx">
       <DependentUpon>FrmAddAirline.cs</DependentUpon>
