@@ -173,6 +173,20 @@ namespace AirTransport.Models
 
             return response.IsSuccessStatusCode; //כדי לנקות את התיבות רק אם נוסף
         }
+        //הוספת נוסע
+        public async Task<bool> AddPassenger(Passengers p)
+        {
+            string s = JsonConvert.SerializeObject(p); //הפיכת האובייקט לטקסט ג'יסון
+            var content = new StringContent(s, Encoding.UTF8, "application/json"); //אריזת המידע לשרת
+            response = await Client.PostAsync("https://localhost:7180/api/Passengers", content);
+
+            if (response.IsSuccessStatusCode)
+                MessageBox.Show("הנוסע נוסף בהצלחה");
+            else
+                MessageBox.Show("ההוספה נכשלה");
+
+            return response.IsSuccessStatusCode;
+        }
 
     }
 }

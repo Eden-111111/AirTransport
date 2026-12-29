@@ -34,15 +34,15 @@
             this.label3 = new System.Windows.Forms.Label();
             this.label4 = new System.Windows.Forms.Label();
             this.groupBox1 = new System.Windows.Forms.GroupBox();
-            this.btnSearch = new System.Windows.Forms.Button();
-            this.label5 = new System.Windows.Forms.Label();
-            this.label6 = new System.Windows.Forms.Label();
-            this.txtId = new System.Windows.Forms.TextBox();
-            this.txtBaggageTag = new System.Windows.Forms.TextBox();
-            this.txtOrder = new System.Windows.Forms.TextBox();
-            this.txtWeight = new System.Windows.Forms.TextBox();
-            this.txtBaggageType = new System.Windows.Forms.TextBox();
             this.label7 = new System.Windows.Forms.Label();
+            this.txtBaggageType = new System.Windows.Forms.TextBox();
+            this.txtWeight = new System.Windows.Forms.TextBox();
+            this.txtOrder = new System.Windows.Forms.TextBox();
+            this.txtBaggageTag = new System.Windows.Forms.TextBox();
+            this.txtId = new System.Windows.Forms.TextBox();
+            this.label6 = new System.Windows.Forms.Label();
+            this.label5 = new System.Windows.Forms.Label();
+            this.btnSearch = new System.Windows.Forms.Button();
             ((System.ComponentModel.ISupportInitialize)(this.dgvAllBaggage)).BeginInit();
             this.groupBox1.SuspendLayout();
             this.SuspendLayout();
@@ -114,14 +114,63 @@
             this.groupBox1.TabIndex = 8;
             this.groupBox1.TabStop = false;
             // 
-            // btnSearch
+            // label7
             // 
-            this.btnSearch.Location = new System.Drawing.Point(589, 73);
-            this.btnSearch.Name = "btnSearch";
-            this.btnSearch.Size = new System.Drawing.Size(75, 23);
-            this.btnSearch.TabIndex = 9;
-            this.btnSearch.Text = "סינון ";
-            this.btnSearch.UseVisualStyleBackColor = true;
+            this.label7.AutoSize = true;
+            this.label7.Font = new System.Drawing.Font("Microsoft Sans Serif", 9.75F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(177)));
+            this.label7.Location = new System.Drawing.Point(183, 98);
+            this.label7.Name = "label7";
+            this.label7.Size = new System.Drawing.Size(94, 16);
+            this.label7.TabIndex = 15;
+            this.label7.Text = "מספר תג כבודה";
+            this.label7.Click += new System.EventHandler(this.label7_Click);
+            // 
+            // txtBaggageType
+            // 
+            this.txtBaggageType.Location = new System.Drawing.Point(54, 151);
+            this.txtBaggageType.Name = "txtBaggageType";
+            this.txtBaggageType.Size = new System.Drawing.Size(100, 20);
+            this.txtBaggageType.TabIndex = 14;
+            // 
+            // txtWeight
+            // 
+            this.txtWeight.Location = new System.Drawing.Point(54, 124);
+            this.txtWeight.Name = "txtWeight";
+            this.txtWeight.Size = new System.Drawing.Size(100, 20);
+            this.txtWeight.TabIndex = 13;
+            // 
+            // txtOrder
+            // 
+            this.txtOrder.Location = new System.Drawing.Point(54, 64);
+            this.txtOrder.Name = "txtOrder";
+            this.txtOrder.Size = new System.Drawing.Size(100, 20);
+            this.txtOrder.TabIndex = 12;
+            // 
+            // txtBaggageTag
+            // 
+            this.txtBaggageTag.Location = new System.Drawing.Point(54, 98);
+            this.txtBaggageTag.Name = "txtBaggageTag";
+            this.txtBaggageTag.Size = new System.Drawing.Size(100, 20);
+            this.txtBaggageTag.TabIndex = 11;
+            this.txtBaggageTag.TextChanged += new System.EventHandler(this.textBox2_TextChanged);
+            // 
+            // txtId
+            // 
+            this.txtId.Location = new System.Drawing.Point(54, 27);
+            this.txtId.Name = "txtId";
+            this.txtId.Size = new System.Drawing.Size(100, 20);
+            this.txtId.TabIndex = 10;
+            // 
+            // label6
+            // 
+            this.label6.AutoSize = true;
+            this.label6.Font = new System.Drawing.Font("Microsoft Sans Serif", 9.75F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(177)));
+            this.label6.Location = new System.Drawing.Point(200, 124);
+            this.label6.Name = "label6";
+            this.label6.Size = new System.Drawing.Size(78, 16);
+            this.label6.TabIndex = 9;
+            this.label6.Text = "משקל כבודה";
+            this.label6.Click += new System.EventHandler(this.label6_Click);
             // 
             // label5
             // 
@@ -134,62 +183,14 @@
             this.label5.Text = "סוג מטען";
             this.label5.Click += new System.EventHandler(this.label5_Click);
             // 
-            // label6
+            // btnSearch
             // 
-            this.label6.AutoSize = true;
-            this.label6.Font = new System.Drawing.Font("Microsoft Sans Serif", 9.75F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(177)));
-            this.label6.Location = new System.Drawing.Point(200, 124);
-            this.label6.Name = "label6";
-            this.label6.Size = new System.Drawing.Size(78, 16);
-            this.label6.TabIndex = 9;
-            this.label6.Text = "משקל כבודה";
-            // 
-            // txtId
-            // 
-            this.txtId.Location = new System.Drawing.Point(54, 27);
-            this.txtId.Name = "txtId";
-            this.txtId.Size = new System.Drawing.Size(100, 20);
-            this.txtId.TabIndex = 10;
-            // 
-            // txtBaggageTag
-            // 
-            this.txtBaggageTag.Location = new System.Drawing.Point(54, 98);
-            this.txtBaggageTag.Name = "txtBaggageTag";
-            this.txtBaggageTag.Size = new System.Drawing.Size(100, 20);
-            this.txtBaggageTag.TabIndex = 11;
-            this.txtBaggageTag.TextChanged += new System.EventHandler(this.textBox2_TextChanged);
-            // 
-            // txtOrder
-            // 
-            this.txtOrder.Location = new System.Drawing.Point(54, 64);
-            this.txtOrder.Name = "txtOrder";
-            this.txtOrder.Size = new System.Drawing.Size(100, 20);
-            this.txtOrder.TabIndex = 12;
-            // 
-            // txtWeight
-            // 
-            this.txtWeight.Location = new System.Drawing.Point(54, 124);
-            this.txtWeight.Name = "txtWeight";
-            this.txtWeight.Size = new System.Drawing.Size(100, 20);
-            this.txtWeight.TabIndex = 13;
-            // 
-            // txtBaggageType
-            // 
-            this.txtBaggageType.Location = new System.Drawing.Point(54, 151);
-            this.txtBaggageType.Name = "txtBaggageType";
-            this.txtBaggageType.Size = new System.Drawing.Size(100, 20);
-            this.txtBaggageType.TabIndex = 14;
-            // 
-            // label7
-            // 
-            this.label7.AutoSize = true;
-            this.label7.Font = new System.Drawing.Font("Microsoft Sans Serif", 9.75F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(177)));
-            this.label7.Location = new System.Drawing.Point(183, 98);
-            this.label7.Name = "label7";
-            this.label7.Size = new System.Drawing.Size(94, 16);
-            this.label7.TabIndex = 15;
-            this.label7.Text = "מספר תג כבודה";
-            this.label7.Click += new System.EventHandler(this.label7_Click);
+            this.btnSearch.Location = new System.Drawing.Point(589, 73);
+            this.btnSearch.Name = "btnSearch";
+            this.btnSearch.Size = new System.Drawing.Size(75, 23);
+            this.btnSearch.TabIndex = 9;
+            this.btnSearch.Text = "סינון ";
+            this.btnSearch.UseVisualStyleBackColor = true;
             // 
             // FrmBaggage
             // 

@@ -67,6 +67,18 @@
     <Compile Include="GUI\AddAircraft.Designer.cs">
       <DependentUpon>AddAircraft.cs</DependentUpon>
     </Compile>
+    <Compile Include="GUI\AddBaggage.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="GUI\AddBaggage.Designer.cs">
+      <DependentUpon>AddBaggage.cs</DependentUpon>
+    </Compile>
+    <Compile Include="GUI\AddPassenger.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="GUI\AddPassenger.Designer.cs">
+      <DependentUpon>AddPassenger.cs</DependentUpon>
+    </Compile>
     <Compile Include="GUI\FrmAddAirline.cs">
       <SubType>Form</SubType>
     </Compile>
@@ -141,6 +153,12 @@
     </EmbeddedResource>
     <EmbeddedResource Include="GUI\AddAircraft.resx">
       <DependentUpon>AddAircraft.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="GUI\AddBaggage.resx">
+      <DependentUpon>AddBaggage.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="GUI\AddPassenger.resx">
+      <DependentUpon>AddPassenger.cs</DependentUpon>
     </EmbeddedResource>
     <EmbeddedResource Include="GUI\FrmAddAirline.resx">
       <DependentUpon>FrmAddAirline.cs</DependentUpon>
