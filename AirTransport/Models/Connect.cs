@@ -187,6 +187,48 @@ namespace AirTransport.Models
 
             return response.IsSuccessStatusCode;
         }
+        //הוספת מטען
+        public async Task<bool> AddBaggage(Baggage a)
+        {
+            string s = JsonConvert.SerializeObject(a);
+            var content = new StringContent(s, Encoding.UTF8, "application/json");
+            response = await Client.PostAsync("https://localhost:7180/api/Baggage", content);
+
+            if (response.IsSuccessStatusCode)
+                MessageBox.Show("המטען נוסף בהצלחה");
+            else
+                MessageBox.Show("ההוספה נכשלה");
+
+            return response.IsSuccessStatusCode;
+        }
+        //הוספת טרמינל
+        public async Task<bool> AddTerminal(Terminals t)
+        {
+            string s = JsonConvert.SerializeObject(t);
+            var content = new StringContent(s, Encoding.UTF8, "application/json");
+            response = await Client.PostAsync("https://localhost:7180/api/Terminals", content);
+
+            if (response.IsSuccessStatusCode)
+                MessageBox.Show("הטרמינל נוסף בהצלחה");
+            else
+                MessageBox.Show("ההוספה נכשלה");
+
+            return response.IsSuccessStatusCode;
+        }
+        //הוספת טיסה
+        public async Task<bool> AddFlight(Flights f)
+        {
+            string s = JsonConvert.SerializeObject(f);
+            var content = new StringContent(s, Encoding.UTF8, "application/json");
+            response = await Client.PostAsync("https://localhost:7180/api/Flights", content);
+
+            if (response.IsSuccessStatusCode)
+                MessageBox.Show("הטיסה נוספה בהצלחה");
+            else
+                MessageBox.Show("ההוספה נכשלה");
+
+            return response.IsSuccessStatusCode;
+        }
 
     }
 }

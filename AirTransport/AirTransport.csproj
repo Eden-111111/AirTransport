@@ -73,11 +73,23 @@
     <Compile Include="GUI\AddBaggage.Designer.cs">
       <DependentUpon>AddBaggage.cs</DependentUpon>
     </Compile>
+    <Compile Include="GUI\AddFlight.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="GUI\AddFlight.Designer.cs">
+      <DependentUpon>AddFlight.cs</DependentUpon>
+    </Compile>
     <Compile Include="GUI\AddPassenger.cs">
       <SubType>Form</SubType>
     </Compile>
     <Compile Include="GUI\AddPassenger.Designer.cs">
       <DependentUpon>AddPassenger.cs</DependentUpon>
+    </Compile>
+    <Compile Include="GUI\AddTerminal.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="GUI\AddTerminal.Designer.cs">
+      <DependentUpon>AddTerminal.cs</DependentUpon>
     </Compile>
     <Compile Include="GUI\FrmAddAirline.cs">
       <SubType>Form</SubType>
@@ -157,8 +169,14 @@
     <EmbeddedResource Include="GUI\AddBaggage.resx">
       <DependentUpon>AddBaggage.cs</DependentUpon>
     </EmbeddedResource>
+    <EmbeddedResource Include="GUI\AddFlight.resx">
+      <DependentUpon>AddFlight.cs</DependentUpon>
+    </EmbeddedResource>
     <EmbeddedResource Include="GUI\AddPassenger.resx">
       <DependentUpon>AddPassenger.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="GUI\AddTerminal.resx">
+      <DependentUpon>AddTerminal.cs</DependentUpon>
     </EmbeddedResource>
     <EmbeddedResource Include="GUI\FrmAddAirline.resx">
       <DependentUpon>FrmAddAirline.cs</DependentUpon>
